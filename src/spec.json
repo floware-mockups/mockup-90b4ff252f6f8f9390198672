@@ -1,0 +1,293 @@
+{
+  "title": "Agenda degli eventi culturali",
+  "description": "Organizza gli appuntamenti della biblioteca e consulta iscrizioni e posti disponibili.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "calendario-eventi",
+      "title": "Calendario eventi",
+      "description": "Appuntamenti culturali, capienza e iscrizioni aggiornati.",
+      "metrics": [
+        {
+          "label": "Eventi in programma",
+          "value": "8"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "46"
+        },
+        {
+          "label": "Iscrizioni registrate",
+          "value": "72"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Categoria",
+        "Posti disponibili",
+        "Iscrizioni"
+      ],
+      "rows": [
+        [
+          "14/06/2026",
+          "10:00",
+          "Racconti tra le nuvole",
+          "Lettura",
+          "8",
+          "12"
+        ],
+        [
+          "14/06/2026",
+          "16:30",
+          "Laboratorio Lumo di carta",
+          "Laboratorio",
+          "3",
+          "15"
+        ],
+        [
+          "15/06/2026",
+          "17:00",
+          "Viaggio nelle stelle di Vela",
+          "Incontro",
+          "6",
+          "14"
+        ],
+        [
+          "16/06/2026",
+          "11:00",
+          "Storie piccole, mondi grandi",
+          "Lettura",
+          "9",
+          "9"
+        ],
+        [
+          "17/06/2026",
+          "15:30",
+          "Nubi: colori e parole",
+          "Laboratorio",
+          "2",
+          "16"
+        ],
+        [
+          "18/06/2026",
+          "18:00",
+          "Il giardino immaginato",
+          "Incontro",
+          "7",
+          "11"
+        ],
+        [
+          "19/06/2026",
+          "10:30",
+          "La valigia dei suoni",
+          "Lettura",
+          "5",
+          "13"
+        ],
+        [
+          "20/06/2026",
+          "16:00",
+          "Costruiamo una città di carta",
+          "Laboratorio",
+          "6",
+          "10"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Categoria",
+        "Posti disponibili",
+        "Iscrizioni"
+      ]
+    },
+    {
+      "id": "iscrizioni",
+      "title": "Iscrizioni agli eventi",
+      "description": "Consulta le prenotazioni per ciascun appuntamento.",
+      "metrics": [
+        {
+          "label": "Iscrizioni attive",
+          "value": "18"
+        },
+        {
+          "label": "In attesa",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Partecipante",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "14/06/2026",
+          "10:00",
+          "Racconti tra le nuvole",
+          "Mira Lumo",
+          "Confermata"
+        ],
+        [
+          "14/06/2026",
+          "16:30",
+          "Laboratorio Lumo di carta",
+          "Timo Vela",
+          "Confermata"
+        ],
+        [
+          "15/06/2026",
+          "17:00",
+          "Viaggio nelle stelle di Vela",
+          "Neri Nubi",
+          "In attesa"
+        ],
+        [
+          "16/06/2026",
+          "11:00",
+          "Storie piccole, mondi grandi",
+          "Lia Riva",
+          "Confermata"
+        ],
+        [
+          "17/06/2026",
+          "15:30",
+          "Nubi: colori e parole",
+          "Suri Lumo",
+          "Confermata"
+        ],
+        [
+          "18/06/2026",
+          "18:00",
+          "Il giardino immaginato",
+          "Dori Vela",
+          "In attesa"
+        ],
+        [
+          "19/06/2026",
+          "10:30",
+          "La valigia dei suoni",
+          "Eli Nubi",
+          "Confermata"
+        ],
+        [
+          "20/06/2026",
+          "16:00",
+          "Costruiamo una città di carta",
+          "Vani Riva",
+          "Confermata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Partecipante",
+        "Stato"
+      ]
+    },
+    {
+      "id": "spazi-e-capienze",
+      "title": "Spazi e capienze",
+      "description": "Disponibilità delle sale dedicate alle attività culturali.",
+      "metrics": [
+        {
+          "label": "Sale disponibili",
+          "value": "3"
+        },
+        {
+          "label": "Posti complessivi liberi",
+          "value": "46"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Evento",
+        "Capienza",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "14/06/2026",
+          "10:00",
+          "Sala Glicine",
+          "Racconti tra le nuvole",
+          "20",
+          "8"
+        ],
+        [
+          "14/06/2026",
+          "16:30",
+          "Atelier Lumo",
+          "Laboratorio Lumo di carta",
+          "18",
+          "3"
+        ],
+        [
+          "15/06/2026",
+          "17:00",
+          "Sala Glicine",
+          "Viaggio nelle stelle di Vela",
+          "20",
+          "6"
+        ],
+        [
+          "16/06/2026",
+          "11:00",
+          "Sala Nubi",
+          "Storie piccole, mondi grandi",
+          "18",
+          "9"
+        ],
+        [
+          "17/06/2026",
+          "15:30",
+          "Atelier Lumo",
+          "Nubi: colori e parole",
+          "18",
+          "2"
+        ],
+        [
+          "18/06/2026",
+          "18:00",
+          "Sala Glicine",
+          "Il giardino immaginato",
+          "20",
+          "7"
+        ],
+        [
+          "19/06/2026",
+          "10:30",
+          "Sala Nubi",
+          "La valigia dei suoni",
+          "18",
+          "5"
+        ],
+        [
+          "20/06/2026",
+          "16:00",
+          "Atelier Lumo",
+          "Costruiamo una città di carta",
+          "18",
+          "6"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Evento",
+        "Capienza",
+        "Posti disponibili"
+      ]
+    }
+  ],
+  "layout": "agenda"
+}
